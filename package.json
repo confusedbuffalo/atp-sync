@@ -30,7 +30,7 @@
         "axios": "^1.22.0",
         "axios-retry": "^4.5.0",
         "countries-list": "^3.4.1",
-        "libphonenumber-js": "^1.13.17",
+        "libphonenumber-js": "^1.13.18",
         "lru-cache": "^11.5.3",
         "name-suggestion-index": "^9.0.20261121",
         "normalize-url": "^10.0.0",
