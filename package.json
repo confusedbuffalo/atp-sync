@@ -38,7 +38,7 @@
         "preact": "^11.3.0",
         "preact-render-to-string": "^6.8.4",
         "slugify": "^1.6.9",
-        "tldts": "^7.6.6"
+        "tldts": "^7.6.9"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
